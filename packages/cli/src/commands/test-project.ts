@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const cliTestFixturesDir = fileURLToPath(import.meta.resolve("../../test-fixtures"));
 const kirieAddonDir = fileURLToPath(import.meta.resolve("../../../kirie/addon/addons/kirie"));
 const repositoryTmpDir = fileURLToPath(import.meta.resolve("../../../../.tmp"));
-const godotCefSha256 = "d4fee44698591e42ce05f743ccd080b88ca36263d8d0e1b3b7ae00f85a6becba";
+const godotCefSha256 = "cbf6e3348402f8e6b33443029a3512199c2cd9ce86389ab7a54da9e331ea3ff3";
 
 async function copyCliProject(prefix: string): Promise<string> {
   await fs.mkdir(repositoryTmpDir, { recursive: true });

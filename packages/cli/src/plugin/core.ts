@@ -32,10 +32,10 @@ const corePlugin: KiriePlugin = {
       source: {
         type: "remote",
         archivePath: "dist/addons/godot_cef",
-        sha256: "d4fee44698591e42ce05f743ccd080b88ca36263d8d0e1b3b7ae00f85a6becba",
-        url: "https://github.com/dsh0416/godot-cef/releases/download/v2.2.0/godot_cef-v2.2.0.zip",
+        sha256: "cbf6e3348402f8e6b33443029a3512199c2cd9ce86389ab7a54da9e331ea3ff3",
+        url: "https://github.com/dsh0416/godot-cef/releases/download/v2.2.1/godot_cef-v2.2.1.zip",
       },
-      version: "2.2.0",
+      version: "2.2.1",
     },
   ],
 };
