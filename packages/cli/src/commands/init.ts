@@ -5,7 +5,7 @@ import path from "node:path";
 import { downloadTemplate } from "giget";
 
 const KIRIE_TEMPLATES_REPOSITORY = "moeru-ai/kirie-templates";
-export const KIRIE_TEMPLATES_COMMIT = "c27b177e10f451f386872586e14f219970880475";
+export const KIRIE_TEMPLATES_COMMIT = "8326feec15fd4edf52df814afa48bbde3865e122";
 
 export interface InitOptions {
   cwd?: string;
