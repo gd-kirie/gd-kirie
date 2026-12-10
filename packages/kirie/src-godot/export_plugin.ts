@@ -1,6 +1,7 @@
 import { KirieGodotCefConfig } from "./godot_cef_config";
 
 interface KirieExportOption {
+  [key: string]: unknown;
   option: { name: string; type: Variant.Type };
   default_value: boolean;
 }
