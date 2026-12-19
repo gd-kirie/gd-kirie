@@ -21,7 +21,7 @@ export class _PointerInputForwarder extends RefCounted {
     this._last_positions.clear();
     this._active_pointers.clear();
     for (const pointer_id of active_pointers.keys()) {
-      const state = active_pointers.get(pointer_id);
+      const state = active_pointers.get(pointer_id)!;
       const position = state.position;
       let event: InputEvent;
       if (state.pointer_type === "mouse") {
@@ -163,7 +163,7 @@ export class _PointerInputForwarder extends RefCounted {
         position: position,
       });
     } else if (phase === "move" && this._active_pointers.has(pointer_id)) {
-      const state = this._active_pointers.get(pointer_id);
+      const state = this._active_pointers.get(pointer_id)!;
       state.position = position;
     } else if (phase === "up" || phase === "cancel") {
       this._active_pointers.erase(pointer_id);
@@ -224,7 +224,7 @@ export class _PointerInputForwarder extends RefCounted {
     let button_index = this._mouse_button_index(dom_button);
     if (button_index === MouseButton.MOUSE_BUTTON_NONE && phase === "cancel") {
       if (this._active_pointers.has(pointer_id)) {
-        const state = this._active_pointers.get(pointer_id);
+        const state = this._active_pointers.get(pointer_id)!;
         button_index = this._mouse_button_index(state.button);
       }
     }

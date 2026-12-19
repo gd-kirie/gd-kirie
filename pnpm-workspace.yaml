@@ -24,19 +24,19 @@ catalog:
   eslint: ^10.17.0
   eslint-plugin-format: ^2.0.1
   ini: ^7.0.0
-  tsdown: ^0.23.10
+  tsdown: ^0.23.11
   typescript: ^6.0.3
-  typescript-to-gdscript: ^0.1.15
+  typescript-to-gdscript: ^0.2.1
   vite: ^8.4.4
   vitest: 4.1.12
   xsai: ^0.5.0-beta.6
 
 minimumReleaseAgeExclude:
-  - tsdown@0.23.9 || 0.23.10
+  - tsdown@0.23.9 || 0.23.10 || 0.23.11
   - "@types/node@26.6.11 || 26.6.12"
-  - typescript-to-gdscript@0.1.15
+  - typescript-to-gdscript@0.1.15 || 0.2.1
   - vite@8.4.2 || 8.4.3 || 8.4.4
-  - rolldown-plugin-dts@0.30.5 || 0.31.0
+  - rolldown-plugin-dts@0.30.5 || 0.31.0 || 0.31.3
   - eslint@10.16.0 || 10.17.0
   - "@eslint/config-array@0.23.7"
   - "@yuku-toolchain/darwin-arm64@0.30.1"
